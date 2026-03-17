@@ -177,3 +177,13 @@ console.log(`${x1} - ${y1} =`, x1 - y1);
 console.log(`${x1} * ${y1} =`, x1 * y1);
 console.log(`${x1} / ${y1} =`, x1 / y1);
 
+
+let a2 = 15;
+let b2 = 7;
+
+console.log(`a2 = ${a2}, b2 = ${b2}`);
+console.log(`Сложение: ${a2} + ${b2} =`, a2 + b2);
+console.log(`Умножение: ${a2} * ${b2} =`, a2 * b2);
+console.log(`Вычитание: ${a2} - ${b2} =`, a2 - b2);
+console.log(`Деление: ${a2} / ${b2} =`, a2 / b2);
+
