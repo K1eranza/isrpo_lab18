@@ -21,7 +21,7 @@ let userName = "Алексей";
 console.log(`Привет, ${userName}!`);
 
 let price = 99.99;
-let temperature = -15;
+let temperature1 = -15;
 let infinity = 1 / 0;
 let notANumber = 0 / 0;
 console.log("Infinity:", infinity);
@@ -187,3 +187,100 @@ console.log(`Умножение: ${a2} * ${b2} =`, a2 * b2);
 console.log(`Вычитание: ${a2} - ${b2} =`, a2 - b2);
 console.log(`Деление: ${a2} / ${b2} =`, a2 / b2);
 
+console.log("\nзадание №1:");
+
+let temperature = 25;
+
+if (temperature > 25) {
+    console.log("Жарко");
+} else if (temperature > 15) {
+    console.log("Тепло");
+} else {
+    console.log("Холодно");
+}
+
+console.log("\nзадание №2:");
+let isLoggedIn = true;
+let isAdmin = false;
+
+if (isLoggedIn && isAdmin) {
+    console.log("Полный доступ");
+} else if (isLoggedIn && !isAdmin) {
+    console.log("Ограниченный доступ");
+} else {
+    console.log("Доступ запрещён");
+}
+
+console.log("\nзадание №3:");
+let a3 = 10;
+let b3 = "10";
+
+console.log(`a3 = ${a3} (${typeof a3}), b3 = ${b3} (${typeof b3})`);
+console.log('a3 == b3:', a3 == b3);   
+console.log('a3 === b3:', a3 === b3); 
+
+
+let age2 = 20;
+let message = age2 >= 18 ? "Совершеннолетний" : "Несовершеннолетний";
+console.log(`Возраст ${age2}:`, message);
+
+console.log("\nзадание №4:");
+
+let monthNumber = 3;
+let monthName;
+
+switch (monthNumber) {
+    case 1:
+        monthName = "Январь";
+        break;
+    case 2:
+        monthName = "Февраль";
+        break;
+    case 3:
+        monthName = "Март";
+        break;
+    case 4:
+        monthName = "Апрель";
+        break;
+    case 5:
+        monthName = "Май";
+        break;
+    case 6:
+        monthName = "Июнь";
+        break;
+    case 7:
+        monthName = "Июль";
+        break;
+    case 8:
+        monthName = "Август";
+        break;
+    case 9:
+        monthName = "Сентябрь";
+        break;
+    case 10:
+        monthName = "Октябрь";
+        break;
+    case 11:
+        monthName = "Ноябрь";
+        break;
+    case 12:
+        monthName = "Декабрь";
+        break;
+    default:
+        monthName = "Неверный номер месяца";
+}
+
+console.log(`Месяц №${monthNumber}:`, monthName);
+
+let day = 2;
+console.log(`День ${day} (без break):`);
+switch (day) {
+    case 1:
+        console.log("Понедельник");
+    case 2:
+        console.log("Вторник");
+    case 3:
+        console.log("Среда");
+    default:
+        console.log("Остальные дни");
+}
