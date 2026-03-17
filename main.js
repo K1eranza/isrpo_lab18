@@ -91,3 +91,43 @@ let newPrice = 100;
 console.log("Значение newPrice:", newPrice, "| Тип:", typeof newPrice);
 newPrice = "сто рублей";
 console.log("Значение newPrice:", newPrice, "| Тип:", typeof newPrice);
+
+let num = 42;
+let str1 = String(num);
+let str2 = num.toString();
+let str3 = "" + num;
+console.log('String(42):', str1, '| тип:', typeof str1);
+console.log('42.toString():', str2, '| тип:', typeof str2);
+console.log('"" + 42:', str3, '| тип:', typeof str3);
+
+let strNum = "123";
+let int1 = Number(strNum);
+let int2 = parseInt("42.5");
+let float = parseFloat("3.14");
+let int3 = +"99";
+console.log('Number("123"):', int1, '| тип:', typeof int1);
+console.log('parseInt("42.5"):', int2, '| тип:', typeof int2);
+console.log('parseFloat("3.14"):', float, '| тип:', typeof float);
+console.log('+"99":', int3, '| тип:', typeof int3);
+
+let bool1 = Boolean(1);
+let bool2 = !!1;
+let bool3 = Boolean(0);
+let bool4 = Boolean("");
+console.log('Boolean(1):', bool1);
+console.log('!!1:', bool2);
+console.log('Boolean(0):', bool3);
+console.log('Boolean(""):', bool4);
+
+console.log('"5" + 3 =', "5" + 3); 
+console.log('"5" - 3 =', "5" - 3); 
+console.log('"5" * "2" =', "5" * "2"); 
+console.log('true + 1 =', true + 1);
+console.log('false + 1 =', false + 1); 
+console.log('null + 1 =', null + 1); 
+console.log('undefined + 1 =', undefined + 1); 
+
+console.log('Правило 1: "5" + 3 + 2 =', "5" + 3 + 2); 
+console.log('Правило 2: "5" - 3 =', "5" - 3); 
+console.log('ВЫВОД: Всегда явно преобразуйте типы, чтобы избежать ошибок!');
+
