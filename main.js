@@ -151,3 +151,29 @@ let arr2 = [1, 2, 3];
 console.log('arr1 == arr2:', arr1 == arr2);  
 console.log('arr1 === arr2:', arr1 === arr2); 
 
+console.log("Это обычное сообщение");
+console.warn("Это предупреждение");
+console.error("Это ошибка");
+
+console.group("Пользователь");
+console.log("Имя: Эля");
+console.log("Возраст: 18");
+console.groupEnd();
+
+console.table([
+    { name: "Роман", age: 19 },
+    { name: "Эля", age: 18 }
+]);
+
+console.time("Цикл");
+for (let i = 0; i < 1000000; i++) {
+}
+console.timeEnd("Цикл");
+
+let x1 = 10;
+let y1 = 5;
+console.log(`${x1} + ${y1} =`, x1 + y1);
+console.log(`${x1} - ${y1} =`, x1 - y1);
+console.log(`${x1} * ${y1} =`, x1 * y1);
+console.log(`${x1} / ${y1} =`, x1 / y1);
+
