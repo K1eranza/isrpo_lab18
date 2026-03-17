@@ -129,5 +129,25 @@ console.log('undefined + 1 =', undefined + 1);
 
 console.log('Правило 1: "5" + 3 + 2 =', "5" + 3 + 2); 
 console.log('Правило 2: "5" - 3 =', "5" - 3); 
-console.log('ВЫВОД: Всегда явно преобразуйте типы, чтобы избежать ошибок!');
+
+console.log('5 == "5":', 5 == "5");   
+console.log('5 === "5":', 5 === "5"); 
+console.log('0 == false:', 0 == false);   
+console.log('0 === false:', 0 === false); 
+console.log('null == undefined:', null == undefined);   
+console.log('null === undefined:', null === undefined); 
+
+let obj1 = { name: "John" };
+let obj2 = { name: "John" };
+let obj3 = obj1; 
+
+console.log('obj1 == obj2:', obj1 == obj2);   
+console.log('obj1 === obj2:', obj1 === obj2); 
+console.log('obj1 == obj3:', obj1 == obj3);   
+console.log('obj1 === obj3:', obj1 === obj3); 
+
+let arr1 = [1, 2, 3];
+let arr2 = [1, 2, 3];
+console.log('arr1 == arr2:', arr1 == arr2);  
+console.log('arr1 === arr2:', arr1 === arr2); 
 
