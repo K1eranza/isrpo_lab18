@@ -72,4 +72,22 @@ console.log(`${a} * ${b} =`, a * b);
 console.log(`${a} / ${b} =`, a / b);
 
 console.log('10 + "5" =', 10 + "5");
-console.log('"10" - 5 =', "10" - 5); 
+console.log('"10" - 5 =', "10" - 5);
+
+console.log('typeof "текст":', typeof "текст");
+console.log('typeof 42:', typeof 42); 
+console.log('typeof true:', typeof true);
+console.log('typeof undefined:', typeof undefined); 
+console.log('typeof null:', typeof null); 
+console.log('typeof {}:', typeof {}); 
+console.log('typeof []:', typeof []); 
+console.log('typeof function(){}:', typeof function() {}); 
+
+let numberX = null;
+console.log('numberX === null:', numberX === null); 
+
+
+let newPrice = 100;
+console.log("Значение newPrice:", newPrice, "| Тип:", typeof newPrice);
+newPrice = "сто рублей";
+console.log("Значение newPrice:", newPrice, "| Тип:", typeof newPrice);
